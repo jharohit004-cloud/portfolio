@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rohit Jha, Senior Operations Manager. Finance operations, service delivery and workflow automation.">
+<meta name="theme-color" content="#f2f5f8">
+<title>Rohit Jha | Senior Operations Manager</title>
+<style>
+:root{--ink:#111f31;--muted:#49596b;--navy:#142941;--line:#d9e1e9;--wash:#f2f5f8;--gold:#d9bd86;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.22em}
+:focus-visible{outline:3px solid #356da1;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.055em;line-height:1.02}
+h2{font-size:clamp(2.4rem,5.2vw,4.4rem)}
+h3{line-height:1.2;letter-spacing:-.025em}
+.wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}
+.label{color:var(--muted);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.105em}
+header{border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:720;white-space:nowrap}
+.mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--navy);font:1rem var(--serif)}
+.navlinks{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px 24px}
+.navlinks a{font-size:.92rem;font-weight:650;text-decoration:none}
+.navlinks a:hover,.hero-contact a:hover{text-decoration:underline}
+.hero{background:linear-gradient(125deg,#fff 42%,#eef3f8);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(34px,6vw,88px);align-items:center;padding-block:clamp(52px,7vw,98px)}
+.hero h1{font-size:clamp(4rem,9.1vw,8.25rem)}
+.hero-role{margin-top:13px;font-size:clamp(1.12rem,2.3vw,1.53rem);font-weight:720;line-height:1.25}
+.intro{max-width:51ch;color:var(--muted);margin-top:15px;font-size:1.08rem}
+.hero-skills{margin:24px 0 22px}
+.hero-skills ul{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 0;padding:0;list-style:none}
+.hero-skills li{border:1px solid #cbd6e1;background:#fdfefe;padding:4px 9px;color:#304962;font-size:.875rem;font-weight:620}
+.actions,.hero-contact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.button,.gallery-controls button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 15px;border:1px solid #a9b8c8;border-radius:4px;background:#fff;font:inherit;font-weight:650;text-decoration:none;color:var(--ink)}
+.button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.button:hover,.gallery-controls button:not(:disabled):hover{box-shadow:inset 0 0 0 1px currentColor}
+.hero-contact{margin-top:8px;color:var(--muted);font-size:.88rem}
+.hero-contact a{display:inline-flex;align-items:center;min-height:44px;color:#294e72;font-weight:680}
+.ledger{background:var(--navy);color:#fff;padding:clamp(22px,3.7vw,42px);border-top:3px solid var(--gold);box-shadow:0 18px 36px #1429411a}
+.ledger h2{font-family:inherit;line-height:1.42;color:#e4c894}
+.ledger dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:20px 0 0}
+.ledger dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px;padding:13px 10px 13px 0;border-top:1px solid #ffffff36}
+.ledger dl div:nth-child(2n+3){border-left:1px solid #ffffff36;padding-left:14px}
+.ledger dl div:first-child{grid-column:1/-1;border:0;padding-top:0;padding-bottom:20px}
+.ledger dt{font-size:.875rem;line-height:1.4;color:#dce7f1}
+.ledger dd{margin:0;font:2rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.ledger dl div:first-child dd{font-size:clamp(3.5rem,6.8vw,6.2rem);letter-spacing:-.055em}
+.section{padding-block:clamp(52px,7vw,92px)}
+.heading{display:grid;align-content:start;gap:12px;margin-bottom:28px}
+.heading p{color:var(--muted);max-width:57ch}
+.career{background:var(--wash);border-bottom:1px solid var(--line)}
+.columns{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1.32fr);gap:clamp(26px,6vw,78px)}
+.job{border-top:1px solid #bac8d6;padding:20px 0 22px}
+.job:first-child{border-top:2px solid #ae8b4d}
+.job .label{margin-bottom:6px}
+.job h3{font-size:1.27rem}
+.responsibilities{margin:12px 0 0;padding-inline-start:1.15em;color:var(--muted)}
+.responsibilities li+li{margin-top:7px}
+.responsibilities li::marker{color:#54708a}
+.responsibilities strong{color:var(--navy)}
+.gallery-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;color:var(--muted)}
+.gallery-controls:not([hidden]){display:flex;gap:8px}
+.gallery-controls button{cursor:pointer;font-size:.88rem}
+.gallery-controls button:disabled{opacity:.45;cursor:default}
+.project-gallery{display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,317px);align-items:start;gap:15px;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 2px 15px;scrollbar-color:#8294a7 #e9eff4}
+.case{display:grid;align-content:start;gap:9px;min-height:218px;scroll-snap-align:start;padding:17px;background:var(--wash);border:1px solid var(--line);border-top:2px solid #718ba3}
+.case h3{font-size:1.1rem}
+.case-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 8px;color:var(--muted);font-size:.8rem;font-weight:650}
+.case-status{border:1px solid #bbc9d7;background:#fff;padding:1px 6px}
+.tag{color:var(--muted);font-size:.82rem}
+.tool-mark{height:36px;width:40px;display:grid;place-items:center;background:var(--navy)}
+.tool-mark img{display:block;width:24px;height:24px;object-fit:contain}
+.tool-mark.planyx{width:112px;background:white}
+.tool-mark.planyx img{width:102px;height:33px}
+.case details{border-top:1px solid var(--line);padding-top:5px}
+.case summary{cursor:pointer;font-weight:680;color:#254869;min-height:40px;padding-block:6px}
+.flow{margin:6px 0 12px;padding-left:1.3em;font-size:.9rem}
+.flow li+li{margin-top:3px}
+.detail{color:var(--muted)}
+.credentials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.card{border-top:2px solid #ae8b4d;background:var(--wash);padding:19px}
+.card p{margin-top:8px;color:var(--muted)}
+.recognition{border-top:1px solid var(--line)}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}.hero-grid,.columns{grid-template-columns:1fr}.ledger{max-width:590px}}
+@media(max-width:560px){.credentials{grid-template-columns:1fr}.nav{padding-block:12px}.navlinks{gap:4px 11px}.navlinks a{font-size:.85rem}.hero h1{font-size:clamp(3.5rem,14vw,5rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Executive motion and gallery position */
+.hero{
+  background:
+    radial-gradient(ellipse at 95% 12%,#dbe8f6 0%,transparent 52%),
+    linear-gradient(125deg,#fff 42%,#eef3f8);
+}
+.hero-grid{position:relative;isolation:isolate}
+.hero-grid::before{
+  content:"";position:absolute;z-index:-1;inset:0 0 0 49%;pointer-events:none;
+  background:repeating-linear-gradient(90deg,#294b7012 0 1px,transparent 1px 42px);
+  mask-image:linear-gradient(90deg,transparent,#000);
+}
+.ledger{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:radial-gradient(ellipse at 100% 0,#254769,var(--navy) 65%);
+}
+.ledger::before{
+  content:"";position:absolute;z-index:-1;top:-74px;right:-50px;
+  width:240px;height:240px;border:1px solid #dec69935;border-radius:50%;
+  box-shadow:0 0 0 22px #dec69916,0 0 0 44px #dec69910,0 0 0 66px #dec6990c;
+}
+.ledger dl div:first-child dd{color:#f6dfb2}
+.gallery-position{height:4px;margin:5px 2px 0;background:#e1e9f0;overflow:hidden}
+.gallery-position span{display:block;height:100%;background:#526f8d;transform-origin:left center;transform:scaleX(var(--project-progress,0))}
+.gallery-position[hidden]{display:none}
+.case:focus-within{border-top-color:#ae8b4d}
+@media(hover:hover){
+  .case:hover{border-top-color:#ae8b4d;background:#eaf0f6}
+}
+@media(prefers-reduced-motion:no-preference){
+  .hero h1,.hero-role,.hero .intro,.hero-skills,.hero .actions,.hero-contact,.ledger{
+    animation:arrive .62s cubic-bezier(.18,.7,.25,1) both;
+  }
+  .hero-role{animation-delay:55ms}.hero .intro{animation-delay:95ms}
+  .hero-skills{animation-delay:145ms}.hero .actions,.hero-contact{animation-delay:190ms}
+  .ledger{animation-delay:120ms}
+  .ledger::before{animation:ledger-rings 1.15s .16s ease-out both}
+  .ledger dl div{animation:arrive .55s .26s ease-out both}
+  .ledger dl div:nth-child(2),.ledger dl div:nth-child(3){animation-delay:325ms}
+  .ledger dl div:nth-child(4),.ledger dl div:nth-child(5){animation-delay:390ms}
+  .button,.case,.gallery-controls button{transition:background-color .2s,border-color .2s,box-shadow .2s}
+  .case details[open] .flow,.case details[open] .detail{animation:arrive .25s ease-out both}
+  @keyframes arrive{from{opacity:.2;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes ledger-rings{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+}
+
+/* Motion follows the portfolio's data and career progression. */
+.metric-accessible{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ledger::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(112deg,transparent 30%,#d9bd8630 49%,transparent 65%);
+  transform:translateX(-115%);
+}
+.timeline{position:relative;padding-left:26px}
+.timeline::before,.timeline::after{
+  content:"";position:absolute;inset:12px auto 15px 4px;width:2px;
+  background:#c9d6e3;transform-origin:top;
+}
+.timeline::after{background:#997335;transform:scaleY(var(--timeline-progress,1))}
+.timeline .job{position:relative}
+.timeline .job::before{
+  content:"";position:absolute;left:-26px;top:24px;z-index:1;
+  width:10px;height:10px;border:2px solid #987746;border-radius:50%;background:var(--wash);
+}
+.timeline .job.is-current::before{background:#987746;box-shadow:0 0 0 4px #dac79e72}
+.project-gallery{scroll-padding-inline:2px}
+.project-gallery .case{position:relative}
+.project-gallery .case::before{
+  content:"";position:absolute;left:0;right:0;top:-2px;height:2px;
+  background:#a07837;transform-origin:left;transform:scaleX(0);
+}
+.project-gallery .case:is(:hover,:focus-within,:has(details[open]))::before{transform:scaleX(1)}
+.project-gallery .case summary{list-style:none;display:flex;justify-content:space-between;gap:8px}
+.project-gallery .case summary::-webkit-details-marker{display:none}
+.project-gallery .case summary::after{content:"+";display:grid;place-items:center;width:24px;height:24px;border:1px solid #afbfce;border-radius:50%;line-height:1}
+.project-gallery .case details[open] summary::after{transform:rotate(45deg);background:#e7dec8;border-color:#a7956c}
+@media(prefers-reduced-motion:no-preference){
+  .ledger::after{animation:ledger-sweep 1.55s .28s ease-out both}
+  .hero h1{animation-name:name-reveal;animation-duration:.85s}
+  .timeline .job::before,.project-gallery .case::before,.project-gallery .case summary::after{transition:transform .32s,background-color .25s,box-shadow .25s}
+  .project-gallery .case details[open] .flow li{animation:arrive .32s ease-out both}
+  .project-gallery .case details[open] .flow li:nth-child(2){animation-delay:65ms}
+  .project-gallery .case details[open] .flow li:nth-child(3){animation-delay:130ms}
+  @keyframes ledger-sweep{to{transform:translateX(115%)}}
+  @keyframes name-reveal{from{clip-path:inset(0 100% 0 0);opacity:.4}to{clip-path:inset(0 0 -.12em 0);opacity:1}}
+}
+@media(prefers-reduced-motion:reduce){.timeline::after{transform:none}}
+
+/* Project cards show the outcome and workflow before opening the full case study. */
+.project-gallery{
+  grid-auto-columns:min(91%,500px);
+  gap:22px;
+  padding-block:8px 18px;
+  scroll-snap-type:x mandatory;
+}
+.project-gallery .case{
+  min-height:0;padding:0;gap:0;overflow:hidden;
+  background:#fff;border:1px solid #ccd7e2;border-radius:10px;
+  box-shadow:0 5px 12px #14294110;
+}
+.project-gallery .case::before{display:none}
+.case-cover{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  gap:8px;min-height:172px;padding:20px 22px;color:#fff;
+  background:radial-gradient(ellipse at 94% 0,#315578 0,transparent 70%),var(--navy);
+}
+.project-gallery .case:nth-child(3n+2) .case-cover{background:radial-gradient(ellipse at 94% 0,#325965 0,transparent 70%),#14353e}
+.project-gallery .case:nth-child(3n) .case-cover{background:radial-gradient(ellipse at 94% 0,#454e73 0,transparent 70%),#222d47}
+.case-cover::before{
+  content:"";position:absolute;z-index:-1;top:-66px;right:-35px;width:208px;height:208px;
+  border:1px solid #d9bd8660;border-radius:50%;
+  box-shadow:0 0 0 22px #d9bd8622,0 0 0 45px #d9bd8616;
+}
+.case-cover::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(112deg,transparent 25%,#e7c78e26 50%,transparent 74%);
+  transform:translateX(-110%);
+}
+.case-cover-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:auto}
+.case-cover .case-meta{justify-content:flex-start;color:#edf3f9}
+.case-cover .case-status{border-color:#ffffff60;background:#ffffff14;color:#fff}
+.case-cover .tool-mark{flex:none;width:46px;height:38px;background:#ffffff12;border-radius:4px}
+.case-cover .tool-mark img{width:29px;height:29px}
+.case-cover .tool-mark.planyx{width:118px;background:white}
+.case-cover .tool-mark.planyx img{width:105px;height:34px}
+.project-gallery .case h3{font:400 clamp(1.5rem,3.5vw,2.15rem)/1.08 var(--serif);letter-spacing:-.035em}
+.case-cover .tag{color:#dbe7f2;font-size:.85rem}
+.case-body{padding:16px 22px 10px}
+.case-outcome{border-left:3px solid #ad8846;padding-left:10px;font-weight:650;line-height:1.45}
+.case-body .flow{
+  position:relative;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:9px;padding:0;margin:16px 0;
+}
+.case-body .flow::before{content:"";position:absolute;inset:8px 14px auto;height:1px;background:#aebfd1;transform-origin:left}
+.case-body .flow li{
+  position:relative;margin:0;padding:23px 7px 8px;border:1px solid #dbe4ed;
+  border-radius:4px;background:#f1f5f9;font-size:.82rem;line-height:1.35;overflow-wrap:anywhere;
+}
+.case-body .flow li::before{
+  content:"";position:absolute;top:5px;left:8px;width:7px;height:7px;
+  border:1px solid #fff;border-radius:50%;background:#647e9a;
+}
+.case-body details{margin-top:6px}
+.case-body .detail{padding:4px 0 12px}
+@media(max-width:440px){
+  .case-cover,.case-body{padding-inline:15px}
+  .case-cover .tool-mark.planyx{width:91px}
+  .case-cover .tool-mark.planyx img{width:82px}
+  .case-body .flow{gap:5px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .project-gallery .case{transition:box-shadow .24s,border-color .24s}
+  .project-gallery .case:is(:hover,:focus-within){border-color:#829ab1;box-shadow:0 7px 16px #14294125}
+  .case-cover::before{transition:transform .65s cubic-bezier(.2,.7,.25,1)}
+  .case:is(:hover,:focus-within) .case-cover::before{transform:translate(-12px,8px) scale(1.13)}
+  .case.has-entered .case-cover::after{animation:project-sweep .85s ease-out both}
+  .case.has-entered .flow li{animation:project-step .43s ease-out both}
+  .case.has-entered .flow li:nth-child(2){animation-delay:90ms}
+  .case.has-entered .flow li:nth-child(3){animation-delay:180ms}
+  @keyframes project-sweep{to{transform:translateX(115%)}}
+  @keyframes project-step{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}
+
+/* Phone layout: visible navigation, thumb-sized controls and one project per swipe. */
+.gallery-count{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .nav{min-height:0;display:grid;gap:6px;padding-block:10px 2px}
+  .brand{min-height:38px}
+  .navlinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:0;border-top:1px solid var(--line)}
+  .navlinks a{display:grid;place-items:center;min-height:44px}
+  .hero-grid{gap:24px;padding-block:36px}
+  .hero h1{font-size:clamp(3.45rem,13vw,5rem)}
+  .intro{font-size:1rem}
+  .hero-role{margin-top:9px}
+  .hero-skills{margin-block:18px}
+  .hero-skills ul{gap:6px}
+  .hero-skills li{font-size:.82rem}
+  .hero .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .hero .actions .button{min-height:48px;padding-inline:7px;font-size:.85rem;text-align:center}
+  .hero-contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:9px}
+  .hero-contact a{justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:4px;background:#ffffffa0}
+  .hero-contact span{grid-column:1/-1}
+  .ledger{width:100%;padding:18px}
+  .ledger dl{margin-top:12px}
+  .ledger dl div{padding-block:10px}
+  .ledger dl div:first-child{padding-bottom:13px}
+  .section{padding-block:42px}
+  .heading{gap:9px;margin-bottom:18px}
+  .columns{gap:12px}
+  .columns .heading{margin-bottom:8px}
+  .timeline{padding-left:20px}
+  .timeline .job::before{left:-20px}
+  .job{padding-block:15px}
+  .responsibilities li+li{margin-top:10px}
+  .gallery-toolbar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px}
+  #gallery-guide{grid-column:1/-1;font-size:.9rem}
+  .gallery-controls button{padding-inline:12px}
+  .project-gallery{grid-auto-columns:100%;gap:12px;padding-inline:0;scroll-padding-inline:0}
+  .case-cover{min-height:126px;padding:14px}
+  .case-cover-top{margin-bottom:4px}
+  .case-body{padding:13px 14px 8px}
+  .case-body .flow{grid-template-columns:1fr;gap:5px;margin-block:12px}
+  .case-body .flow::before{top:10px;bottom:10px;left:13px;right:auto;width:1px;height:auto}
+  .case-body .flow li{padding:7px 8px 7px 26px;font-size:.875rem}
+  .case-body .flow li::before{top:50%;left:9px;transform:translateY(-50%)}
+  .case-body summary{min-height:44px;align-items:center}
+}
+</style>
+</head>
+<body>
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="mark" aria-hidden="true">RJ</span> Rohit Jha</a><div class="navlinks"><a href="#experience">Experience</a><a href="#automation">Automation</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+<section class="hero" aria-labelledby="name">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="name">Rohit Jha</h1>
+      <p class="hero-role">Senior Operations Manager</p>
+      <p class="intro">I lead multi-client finance and UK payroll operations at QX Global Group, with a focus on service delivery, process transitions and automation.</p>
+      <div class="hero-skills" aria-labelledby="skills-title">
+        <h2 class="label" id="skills-title">Core skills</h2>
+        <ul>
+          <li>Finance operations &amp; order-to-cash</li>
+          <li>UK payroll</li>
+          <li>KPI &amp; SLA governance</li>
+          <li>Team leadership &amp; process transitions</li>
+          <li>Lean Six Sigma</li>
+          <li>Excel VBA &amp; Power Automate</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="#experience">View experience</a>
+        <a class="button" href="#automation">Explore my automations</a>
+      </div>
+      <div class="hero-contact" id="contact" role="group" aria-label="Contact Rohit Jha" tabindex="-1">
+        <a href="tel:+917000732188">Call Rohit</a>
+        <a href="mailto:jharohit004@outlook.com">Email Rohit</a>
+        <a href="https://www.linkedin.com/in/rohit-jha-05">LinkedIn</a>
+        <span>Ahmedabad, India</span>
+      </div>
+    </div>
+    <aside class="ledger" aria-labelledby="impact"><h2 class="label" id="impact">Operating impact at QX Global Group</h2><dl><div><dt>Annual hours saved through automation</dt><dd><span class="metric-accessible">300+</span><span aria-hidden="true" data-metric="300" data-suffix="+">300+</span></dd></div><div><dt>Automation solutions implemented</dt><dd><span class="metric-accessible">30+</span><span aria-hidden="true" data-metric="30" data-suffix="+">30+</span></dd></div><div><dt>People across cross-functional teams</dt><dd><span class="metric-accessible">30+</span><span aria-hidden="true" data-metric="30" data-suffix="+">30+</span></dd></div><div><dt>Concurrent client projects overseen</dt><dd><span class="metric-accessible">12+</span><span aria-hidden="true" data-metric="12" data-suffix="+">12+</span></dd></div><div><dt>Average rise in client satisfaction across improved projects</dt><dd><span class="metric-accessible">12%</span><span aria-hidden="true" data-metric="12" data-suffix="%">12%</span></dd></div></dl></aside>
+  </div>
+</section>
+<section id="experience" class="career section" aria-labelledby="career-title"><div class="wrap columns"><div class="heading"><h2 id="career-title">Leadership experience</h2><p>8+ years across finance, payroll and shared services, from billing delivery to managing multi-client operations.</p></div><div class="timeline">
+<article class="job">
+  <p class="label">QX Global Group · Aug 2023–Present</p>
+  <h3>Senior Operations Manager</h3>
+  <ul class="responsibilities">
+    <li><strong>Multi-client service delivery</strong> — Lead 30+ colleagues across finance, UK payroll, credit control and client services. Oversee 12+ concurrent client projects and act as the primary contact for escalations.</li>
+    <li><strong>KPI and SLA governance</strong> — Track delivery performance, tailor dashboards to client needs and run regular reviews. Client satisfaction increased by an average of 12% across projects that improved.</li>
+    <li><strong>Onshore-to-offshore transitions</strong> — Oversaw 5+ process transitions, coordinating knowledge transfer and standard operating procedures (SOPs) with onshore and offshore teams to maintain service continuity.</li>
+    <li><strong>Workflow automation and UAT</strong> — Implemented 30+ automation solutions that save 300+ hours annually, using tools such as Excel VBA and Power Apps. Secured client buy-in for internal tools and led adoption and user acceptance testing.</li>
+    <li><strong>Lean Six Sigma</strong> — Applied root cause analysis, failure mode and effects analysis (FMEA) and control plans to reduce defects and remove unnecessary process steps.</li>
+    <li><strong>Coaching and succession planning</strong> — Build competency matrices, set performance goals and mentor future leads. Use structured induction plans and knowledge-transfer trackers to prepare new joiners for delivery.</li>
+  </ul>
+</article>
+<article class="job">
+  <p class="label">Milestone Internet Marketing · Aug 2021–Aug 2023</p>
+  <h3>Senior Finance Analyst</h3>
+  <ul class="responsibilities">
+    <li><strong>Order-to-cash and NetSuite</strong> — Partnered with Sales to enter orders within agreed SLAs and generated weekly and monthly invoices.</li>
+    <li><strong>Month-end billing</strong> — Managed the close queue for addenda, price increases, new clients and auto-renewals. Coordinated with the Scrum Master to align billing with project progress.</li>
+    <li><strong>Invoice adjustments and commissions</strong> — Resolved invoice queries, amendments and adjustments. Calculated Sales and Customer Success commissions on new orders and addenda.</li>
+    <li><strong>Power Automate and Advanced Excel</strong> — Built and implemented a workflow to replace manual collection of data from emails.</li>
+  </ul>
+</article>
+<article class="job">
+  <p class="label">QX Global Group · Aug 2019–Aug 2021</p>
+  <h3>Team Leader, Operations</h3>
+  <ul class="responsibilities">
+    <li><strong>Pay and bill team leadership</strong> — Led five to seven administrators, allocated daily workloads and set daily, weekly and monthly delivery goals.</li>
+    <li><strong>SLA monitoring and quality control</strong> — Oversaw service delivery, reporting and quality checks. Resolved escalations with onshore and offshore delivery teams.</li>
+    <li><strong>Training and knowledge transfer</strong> — Led training for new and existing team members and coordinated handovers when the team took on new work.</li>
+    <li><strong>Excel VBA and reporting automation</strong> — Automated recurring pay and bill tasks and reports, saving up to five hours per week. Consolidated the macros into one toolkit for team use.</li>
+  </ul>
+</article>
+<article class="job">
+  <p class="label">QX Global Group · Feb 2018–Jul 2019</p>
+  <h3>Senior Payroll Administrator</h3>
+  <ul class="responsibilities">
+    <li><strong>Direct and self-bill invoicing</strong> — Generated invoices, monitored unbilled items for self-bill clients and handled client-specific billing requirements.</li>
+    <li><strong>Credit checks and ERP setup</strong> — Reviewed credit ratings for new customers and set up customer records in the ERP in line with compliance requirements.</li>
+    <li><strong>Billing queries and adjustments</strong> — Acted as the point of contact for billing queries and escalations, maintained the client query portal and resolved issues within SLA.</li>
+  </ul>
+</article>
+</div></div></section>
+<section id="automation" class="wrap section" aria-labelledby="automation-title"><div class="heading"><h2 id="automation-title">Automation projects</h2><p>In-house tools I built for finance, payroll and team operations.</p></div>
+<div class="gallery-toolbar">
+  <p id="gallery-guide">Swipe or scroll to browse all 11 projects.</p>
+  <span class="gallery-count" aria-hidden="true" hidden></span>
+  <div class="gallery-controls" hidden>
+    <button type="button" data-project-step="-1" aria-controls="project-gallery">Previous</button>
+    <button type="button" data-project-step="1" aria-controls="project-gallery">Next</button>
+  </div>
+</div>
+<div class="entries project-gallery" id="project-gallery" tabindex="0" role="region" aria-label="Automation project gallery" aria-describedby="gallery-guide">
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Team operations</span><span class="case-status">Live</span></div>
+      <div class="tool-mark planyx"><img src="assets/brochure-tool-10.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Planyx</h3>
+    <p class="tag">Chrome · Power Automate · Dataverse</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Gives managers a single view of workloads, deadlines and quality across three reporting levels.</p>
+    <ol class="flow" aria-label="Workflow"><li>Log tasks, time and volume</li><li>Review workload on the Team Board</li><li>Check completed work and track quality</li></ol>
+    <details><summary>Read case study</summary><p class="detail">Analysts log work in a browser side panel. Managers see workload, due dates and completion across three reporting levels. A second reviewer checks completed work, and managers can use average handling time (AHT), accuracy and turnaround data to identify coaching needs.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Accounts payable</span><span class="case-status">Live</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-3.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>AP Invoice Tracker</h3>
+    <p class="tag">Outlook · Xero</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Routes uncertain matches for review before posting to Xero.</p>
+    <ol class="flow" aria-label="Workflow"><li>Read invoice emails and PDFs</li><li>Match invoices to Xero drafts</li><li>Review exceptions and post</li></ol>
+    <details><summary>Read case study</summary><p class="detail">Extracts supplier, purchase order, line items, VAT and gross amount from incoming invoices. The work queue shows matching confidence and holds uncertain matches for review. The tracker also manages supplier queries and reports invoice cycle time, query ageing and days payable outstanding.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Accounts payable</span><span class="case-status">AP module</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-4.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Vendor Statement Reconciliation</h3>
+    <p class="tag">Xero · Excel · Outlook</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Produces an Excel reconciliation and keeps supplier replies subject to reviewer approval.</p>
+    <ol class="flow" aria-label="Workflow"><li>Read supplier statement lines</li><li>Match bills, credits and payments</li><li>Export results and approve a draft reply</li></ol>
+    <details><summary>Read case study</summary><p class="detail">An AP Invoice Tracker module that matches supplier statements to the Xero ledger and produces an Excel reconciliation. A reviewer approves the response before it goes to Outlook Drafts.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Accounts receivable</span><span class="case-status">Live</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-5.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Stripe PI Reconciliation Exporter</h3>
+    <p class="tag">Stripe · Browser extension · Excel</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Exports Payment Intent IDs in one pass and flags any missing IDs for review.</p>
+    <ol class="flow" aria-label="Workflow"><li>Extract Stripe payout transactions</li><li>Check Payment Intent IDs</li><li>Download CSV or copy to Excel</li></ol>
+    <details><summary>Read case study</summary><p class="detail">Collects Payment Intent IDs for payout charge rows in one export, replacing the task of opening each charge and copying its ID. The exporter flags missing IDs for review.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Payroll</span><span class="case-status">Version 4.0</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-6.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Comensura Timesheet Reconciliation</h3>
+    <p class="tag">Comensura · Excel</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Flags missing records and hours mismatches in both directions, with payroll approval kept manual.</p>
+    <ol class="flow" aria-label="Workflow"><li>Export weekly timesheets</li><li>Compare hours and status in both systems</li><li>Save a four-tab reconciliation</li></ol>
+    <details><summary>Read case study</summary><p class="detail">A scheduled export matches records using worker name and week-ending date. The workbook shows hours mismatches and records missing from either system. Payroll approvals stay manual in Tracker.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Credit control</span><span class="case-status">Pilot</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-7.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Creditsafe Risk Monitor</h3>
+    <p class="tag">Creditsafe Connect API</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Shows what changed in a customer’s credit profile and prioritises alerts by severity.</p>
+    <ol class="flow" aria-label="Workflow"><li>Sync portfolio monitoring events</li><li>Compare previous and current values</li><li>Prioritise changes for review</li></ol>
+    <details><summary>Read case study</summary><p class="detail">Highlights changes in customer ratings, recommended credit limits, company status and directors. Events are grouped by severity so credit control teams can prioritise reviews.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Payroll &amp; accounts receivable</span><span class="case-status">Live distribution</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-8.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Remittance Automation</h3>
+    <p class="tag">Teams · Outlook · OneDrive · Power Automate</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Cut measured distribution time from 20 minutes to 1 minute per week.</p>
+    <ol class="flow" aria-label="Workflow"><li>Trigger distribution from Teams</li><li>Validate the latest week-ending file</li><li>Send remittances across five entities</li></ol>
+    <details><summary>Read case study</summary><p class="detail">The distribution flow cut measured effort from 20 minutes to 1 minute per week. A companion tracker that is pending go-live saves incoming PDFs to OneDrive, logs amounts in a workbook and tags emails by outcome.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Property accounting</span><span class="case-status">Live</span></div>
+      <div class="tool-mark"><img src="assets/brochure-tool-9.webp" alt="" loading="lazy"></div>
+    </div>
+    <h3>Bank-to-CRM Auto Reconciliation</h3>
+    <p class="tag">Bank data · CRM · Excel</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Cut measured monthly reconciliation time from 3.3 hours to 10 minutes.</p>
+    <ol class="flow" aria-label="Workflow"><li>Load bank and CRM ledger records</li><li>Match transactions and flag variances</li><li>Record references and variances for audit</li></ol>
+    <details><summary>Read case study</summary><p class="detail">Reconciled 10,191 ledger entries across six years of bank and CRM history for student-accommodation properties, surfacing 226 amount differences. Measured monthly reconciliation effort dropped from 3.3 hours to 10 minutes.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Earlier project</span></div>
+
+    </div>
+    <h3>Email data collection workflow</h3>
+    <p class="tag">Power Automate · Advanced Excel</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Replaced manual email data collection with an automated Excel workflow.</p>
+    <ol class="flow" aria-label="Workflow"><li>Incoming emails</li><li>Power Automate flow</li><li>Excel data collection</li></ol>
+    <details><summary>Read case study</summary><p class="detail">At Milestone Internet Marketing, I built and implemented a workflow that replaced manual data collection from emails. The flow used Power Automate and Advanced Excel to remove a recurring manual step from the finance team’s workflow.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Earlier project</span></div>
+
+    </div>
+    <h3>Pay &amp; bill task and report automation</h3>
+    <p class="tag">Excel VBA · Macros</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Saved up to 5 hours a week on recurring pay and bill tasks and reports.</p>
+    <ol class="flow" aria-label="Workflow"><li>Recurring tasks &amp; reports</li><li>Excel macros</li><li>Up to 5 hours saved weekly</li></ol>
+    <details><summary>Read case study</summary><p class="detail">As a team leader at QX Global Group, I identified recurring tasks and reports that could be automated and implemented Excel macros that saved the team up to five hours per week.</p></details>
+  </div>
+</article>
+<article class="case">
+  <div class="case-cover">
+    <div class="case-cover-top">
+      <div class="case-meta"><span>Earlier project</span></div>
+
+    </div>
+    <h3>Centralised macro toolkit</h3>
+    <p class="tag">Excel VBA · Macros</p>
+  </div>
+  <div class="case-body">
+    <p class="case-outcome">Gave the team one place to find and run its Excel macros.</p>
+    <ol class="flow" aria-label="Workflow"><li>Individual macros</li><li>Centralised toolkit</li><li>One place to access macros</li></ol>
+    <details><summary>Read case study</summary><p class="detail">I consolidated the pay &amp; bill team’s macros into a single tool so colleagues could find and use existing automations from one place.</p></details>
+  </div>
+</article>
+</div>
+<div class="gallery-position" aria-hidden="true" hidden><span></span></div>
+</section>
+<section class="wrap section recognition" aria-labelledby="recognition-title"><div class="heading"><h2 id="recognition-title">Credentials &amp; recognition</h2></div><div class="credentials"><article class="card"><h3>Lean Six Sigma Green Belt</h3><p>QX Global Group · September 2025</p></article><article class="card"><h3>Management Accounts Certification</h3><p>QX Global Group · April 2025</p></article><article class="card"><h3>Tej Award &amp; Kaizen recognition</h3><p>Placed second in the annual Kaizen selection from 175 submissions.</p></article></div></section>
+</main>
+
+<script>
+  const gallery = document.querySelector('#project-gallery');
+  const controls = document.querySelector('.gallery-controls');
+  const galleryPosition = document.querySelector('.gallery-position');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const buttons = [...controls.querySelectorAll('button')];
+  const cards = [...gallery.querySelectorAll('.case')];
+  const galleryCount = document.querySelector('.gallery-count');
+  const phoneGallery = matchMedia('(max-width: 600px)');
+  function updateControls() {
+    const scrollRange = gallery.scrollWidth - gallery.clientWidth;
+    const progress = scrollRange > 0 ? Math.min(1, .08 + .92 * Math.max(0, gallery.scrollLeft) / scrollRange) : 1;
+    galleryPosition.style.setProperty('--project-progress', progress);
+    if (phoneGallery.matches) {
+      const stride = cards[1].offsetLeft - cards[0].offsetLeft;
+      const index = Math.max(0, Math.min(cards.length - 1, Math.round(gallery.scrollLeft / stride)));
+      galleryCount.textContent = `Project ${index + 1} of ${cards.length}`;
+    }
+    galleryCount.hidden = !phoneGallery.matches;
+    buttons[0].disabled = gallery.scrollLeft < 2;
+    buttons[1].disabled = gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 2;
+  }
+  controls.hidden = false;
+  galleryPosition.hidden = false;
+  controls.addEventListener('click', (event) => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const step = Number(button.dataset.projectStep);
+    const distance = cards[1].offsetLeft - cards[0].offsetLeft;
+    const index = Math.round(gallery.scrollLeft / distance) + step;
+    const behavior = reducedMotion.matches ? 'instant' : 'smooth';
+    gallery.scrollTo({left: distance * index, behavior});
+  });
+  gallery.addEventListener('scroll', updateControls, {passive: true});
+  window.addEventListener('resize', updateControls);
+  updateControls();
+
+  if ('IntersectionObserver' in window && typeof Element.prototype.animate === 'function') {
+    const reveal = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        reveal.unobserve(entry.target);
+        if (reducedMotion.matches) continue;
+        entry.target.animate(
+          [{opacity: .55, transform: 'translateY(12px)'}, {opacity: 1, transform: 'translateY(0)'}],
+          {duration: 440, easing: 'cubic-bezier(.18,.7,.25,1)'}
+        );
+      }
+    }, {threshold: .12});
+    document.querySelectorAll('.section .heading, .job, .credentials .card').forEach((item) => reveal.observe(item));
+  }
+
+  const ledger = document.querySelector('.ledger');
+  const metrics = [...ledger.querySelectorAll('[data-metric]')];
+  if ('IntersectionObserver' in window && !reducedMotion.matches) {
+    const countOnce = new IntersectionObserver(([entry], observer) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      if (reducedMotion.matches) return;
+      const start = performance.now();
+      function count(now) {
+        const progress = reducedMotion.matches ? 1 : Math.min(1, Math.max(0, (now - start) / 1050));
+        const eased = 1 - (1 - progress) ** 3;
+        metrics.forEach((metric) => {
+          metric.textContent = Math.round(Number(metric.dataset.metric) * eased) + metric.dataset.suffix;
+        });
+        if (progress < 1) requestAnimationFrame(count);
+      }
+      requestAnimationFrame(count);
+    }, {threshold: .28});
+    countOnce.observe(ledger);
+  }
+
+  const timeline = document.querySelector('.timeline');
+  const jobs = [...timeline.querySelectorAll('.job')];
+  let currentJob;
+  let timelineFrame = 0;
+  function drawTimeline() {
+    timelineFrame = 0;
+    if (reducedMotion.matches) {
+      timeline.style.removeProperty('--timeline-progress');
+      currentJob?.classList.remove('is-current');
+      currentJob = undefined;
+      return;
+    }
+    const bounds = timeline.getBoundingClientRect();
+    const readingLine = innerHeight * .62;
+    const distance = readingLine - bounds.top;
+    const progress = Math.max(0, Math.min(1, distance / bounds.height));
+    timeline.style.setProperty('--timeline-progress', progress);
+    const nextJob = jobs.findLast((job) => job.getBoundingClientRect().top <= readingLine);
+    if (currentJob !== nextJob) {
+      currentJob?.classList.remove('is-current');
+      nextJob?.classList.add('is-current');
+      currentJob = nextJob;
+    }
+  }
+  function scheduleTimeline() {
+    if (!timelineFrame) timelineFrame = requestAnimationFrame(drawTimeline);
+  }
+  window.addEventListener('scroll', scheduleTimeline, {passive: true});
+  window.addEventListener('resize', scheduleTimeline);
+  reducedMotion.addEventListener('change', scheduleTimeline);
+  scheduleTimeline();
+
+  if ('IntersectionObserver' in window) {
+    const projectEntrance = new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        if (!reducedMotion.matches) entry.target.classList.add('has-entered');
+      }
+    }, {threshold: .48});
+    cards.forEach((card) => projectEntrance.observe(card));
+  }
+</script>
+</body>
+</html>
